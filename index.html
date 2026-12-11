@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Elamathi R</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">MyPortfolio<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About me </a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-text">
+        <p class="eyebrow">Hi, WELCOME TO ALL MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Elamathi R</span></h1>
+        <h2>3rd Year Artificial intelligence & Data Science Student</h2>
+        <p class="intro">I am a college student interested in technology, programming and building useful projects. I enjoy learning new skills and turning ideas into simple applications.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">View My Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative initials">
+        <div class="initials">ER</div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-card">
+        <p>Hello! I'm <strong>Elamathi R</strong>, a 3rd-year Artificial Intelligence and Data Science student at <strong>Arunai Engineering College</strong>. I am interested in web development, databases and artificial intelligence.</p>
+        <p>My goal is to improve my technical and problem-solving skills by working on practical projects. I believe that learning by building is a great way to grow as a developer.</p>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <p class="eyebrow">MY LEARNING JOURNEY</p>
+      <h2 class="section-title">My <span>Education</span></h2>
+      <article class="timeline-card">
+        <span class="date">2026 – Present</span>
+        <h3>Artificial Intelligence and Data Science – 3rd Year - cgpa:8.60 </h3>
+        <p>Arunai Engineering College</p>
+        <p class="muted">Currently studying in the 3rd year of my undergraduate degree.</p>
+      </article>
+      <article class="timeline-card">
+        <span class="date">Previous</span>
+        <h3>Higher Secondary Education</h3>
+        <p>VDS jain higher secondary school in TVM</p>
+        <p class="muted">VDS jain higher secondary-2024 </p>
+      </article>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill"><span>HTML</span><div class="track"><i style="width:85%"></i></div></div>
+        <div class="skill"><span>CSS</span><div class="track"><i style="width:75%"></i></div></div>
+        <div class="skill"><span>JavaScript</span><div class="track"><i style="width:60%"></i></div></div>
+        <div class="skill"><span>Python</span><div class="track"><i style="width:70%"></i></div></div>
+        <div class="skill"><span>Java</span><div class="track"><i style="width:60%"></i></div></div>
+        <div class="skill"><span>SQL</span><div class="track"><i style="width:65%"></i></div></div>
+      </div>
+      <p class="small-note">These bars are sample values. Change them to reflect your actual skill levels.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">WHAT I'VE BUILT</p>
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-icon">✦</div>
+          <h3>Product Review Sentiment Analysis</h3>
+          <p>A machine learning project that analyses product reviews and identifies whether the feedback is positive, negative or neutral.</p>
+          <p class="tags">Python · Machine Learning · NLP</p>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">⌘</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website that introduces me, presents my education and skills, and displays my projects.</p>
+          <p class="tags">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">◎</div>
+          <h3>Phishing Link Detection</h3>
+          <p>An academic project idea focused on identifying suspicious links and helping users understand online safety.</p>
+          <p class="tags">AI · Cybersecurity</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <p class="contact-intro">Have a question or want to connect? You can reach me using the details below.</p>
+      <div class="contact-card">
+        <p><strong>Email:</strong> <a href="mailto:yourmail@example.com">elamathimala22@gmail.com</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Elamathi Ram</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener">elamathimala22</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Elamathi R. Built with HTML, CSS & JavaScript.</footer>
+  <button id="topButton" class="top-button" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
